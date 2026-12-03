@@ -1,0 +1,5 @@
+@media (hover: hover) and (pointer: fine) {
+	.navbar .dropdown:hover > .dropdown-menu {
+		display: block;
+	}
+}

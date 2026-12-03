@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS/index.css">
     <title>Sección De IA Generativa</title>
 </head>
 
@@ -19,9 +20,14 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav w-100">
-                        <li class="nav-item">
-                            <a class="nav-link active py-3" aria-current="page"
-                                href="./proyectos.html">Proyectos</a>
+                        <li class="nav-item dropdown d-flex align-items-center">
+                            <a class="nav-link active py-3" aria-current="page" href="./proyectos.html">Proyectos</a>
+                            <button class="nav-link dropdown-toggle py-3" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false" aria-label="Abrir submenú de proyectos"></button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./proyectos-individuales.html">Proyectos Individuales</a></li>
+                                <li><a class="dropdown-item" href="./proyectos-grupales.html">Proyectos Grupales</a></li>
+                            </ul>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link active py-3" aria-current="page" href="./iagenerativa.html">IA
